@@ -8,7 +8,7 @@ Alle Daten des GPS Moduls werden an den Computer weitergeleitet.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - dort erscheinen die Rohdaten (NMEA Sätze) des GPS
 
 Tipp: für einen guten Empfang braucht das GPS freie Sicht zum Himmel.

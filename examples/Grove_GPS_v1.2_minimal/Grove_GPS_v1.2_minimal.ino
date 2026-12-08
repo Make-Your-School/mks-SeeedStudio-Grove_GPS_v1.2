@@ -8,7 +8,7 @@ int count=0;                                // counter for buffer array
 void setup()
 {
     SoftSerial.begin(9600);                 // the SoftSerial baud rate
-    Serial.begin(9600);                     // the Serial port of Arduino baud rate.
+    Serial.begin(115200);                     // the Serial port of Arduino baud rate.
 }
 
 void loop()
