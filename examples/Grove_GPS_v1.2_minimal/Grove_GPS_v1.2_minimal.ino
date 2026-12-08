@@ -10,6 +10,7 @@ const int txPin = 3;
 // Größe des Zwischenspeichers
 const int speicherGroesse = 64;
 
+// eine zweite Serielle Verbindung - zum GPS Modul
 SoftwareSerial gpsSerial(rxPin, txPin);
 
 // Zwischenspeicher für die empfangenen Daten
