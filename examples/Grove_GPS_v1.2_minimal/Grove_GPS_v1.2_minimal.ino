@@ -1,3 +1,5 @@
+// minimal Beispiel um Daten vom GPS Modul zu empfangen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <SoftwareSerial.h>
 SoftwareSerial SoftSerial(2, 3);
