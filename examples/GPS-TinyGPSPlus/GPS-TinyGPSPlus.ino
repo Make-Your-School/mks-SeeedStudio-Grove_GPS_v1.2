@@ -30,7 +30,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_GPS_v1.2_TinyGPSPlus.ino");
+    Serial.println("GPS-TinyGPSPlus.ino");
 
     // die Geschwindigkeit des GPS Moduls
     gpsSerial.begin(9600);
