@@ -1,5 +1,6 @@
 // Beispiel um die Daten des GPS Moduls mit der Library TinyGPSPlus auszuwerten.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_GPS_v1.2
 
 #include <SoftwareSerial.h>
 #include <TinyGPSPlus.h>

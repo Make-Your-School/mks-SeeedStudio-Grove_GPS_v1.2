@@ -1,5 +1,6 @@
 // minimal Beispiel um Daten vom GPS Modul zu empfangen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_GPS_v1.2
 
 #include <SoftwareSerial.h>
 
